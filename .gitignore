@@ -1,0 +1,25 @@
+# Секреты и конфигурации (ЗАМЕНИ на реальные имена файлов, если они называются иначе)
+.env
+.env.local
+config.json
+config.py
+
+# Виртуальное окружение Python
+venv/
+env/
+.env/
+
+# Логи (они указаны в твоем systemd файле)
+*.log
+bot.log
+bot_error.log
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE и ОС
+.vscode/
+.idea/
+.DS_Store
